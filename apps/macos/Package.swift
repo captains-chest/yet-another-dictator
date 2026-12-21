@@ -6,10 +6,10 @@ let package = Package(
     platforms: [.macOS(.v15)],
     dependencies: [
         // Third-party dependencies, pinned exactly; bump deliberately after reviewing the diff.
-        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.1.1"),
+        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.2.0"),
         // Parakeet TDT (Core ML). The NemoTextProcessing trait (a prebuilt binary for text
         // normalisation we don't use) is turned off, so only FluidAudio's own source is linked.
-        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.18.4", traits: []),
+        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.18.7", traits: []),
         // Our own shared core (state machine, shortcut model, transcript cleanup), also used by the
         // iOS app. Pinned exactly like everything else.
         .package(url: "https://github.com/captains-chest/DictationCore.git", exact: "0.3.0"),
